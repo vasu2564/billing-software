@@ -1,0 +1,14 @@
+Windows registry Editor Version 1.0.0
+
+[HKEY_CLASSES_ROOT\.amb]
+@="AnbuBillFile"
+"Content Type"="application/anbu-bill"
+
+[HKEY_CLASSES_ROOT\AnbuBillFile]
+@="Anbu Mobiles Billing File"
+
+[HKEY_CLASSES_ROOT\AnbuBillFile\DefaultIcon]
+@="C:\\Program Files\\Anbu Mobiles Billing Software\\Anbu Mobiles.exe,0"
+
+[HKEY_CLASSES_ROOT\AnbuBillFile\shell\open\command]
+@="C:\\Program Files\\Anbu Mobiles Billing Software\\Anbu Mobiles.exe\"\"%1\""

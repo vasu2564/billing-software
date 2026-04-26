@@ -1,0 +1,5 @@
+Installation Completed Successfully!
+
+Thank you for installing Anbu Mobiles Billing Software.
+
+You can noe lunch the application from Desktop shortcut.

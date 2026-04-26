@@ -1,0 +1,7 @@
+Welcome to Anbu Mobiles Billing Software Setup
+
+Before installing:
+- Close all other applications
+- Ensure enough disk space
+
+Click Next to continue installation
